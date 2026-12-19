@@ -343,7 +343,7 @@ p + p { margin-top: 1rem; }
 .price { font-family: var(--font-serif); font-size: 2.4rem; line-height: 1; color: var(--plum-700); }
 .price-label { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--body); }
 .session-media { border-radius: var(--radius); overflow: hidden; margin-bottom: 1.25rem; border: 1px solid var(--line); }
-.session-media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.session-media img { width: 100%; height: auto; display: block; }
 .session-section .btn { margin-top: 1.25rem; }
 
 /* --- 11. Listen / player --- */
