@@ -627,7 +627,12 @@ textarea.form-input { resize: vertical; min-height: 120px; }
 [data-reveal].in { opacity: 1; transform: none; }
 
 /* --- 21. Responsive --- */
+@media (max-width: 1200px) {
+  .nav-links { gap: 1rem; }
+}
+
 @media (max-width: 1024px) {
+  .nav-links { gap: .75rem; }
   .events-grid { grid-template-columns: repeat(2, 1fr); }
   .trust-grid { grid-template-columns: repeat(2, 1fr); }
 }
